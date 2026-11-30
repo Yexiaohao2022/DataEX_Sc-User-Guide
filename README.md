@@ -606,7 +606,7 @@ If you have other questions or need assistance, please get in touch with our tec
 
 We welcome you to provide typical samples of composite plots to help us improve model training effectiveness.
 
-**Version**: DataEX-Sc V261013
+**Version**: DataEX-Sc V261130
 
 ---
 
@@ -1181,7 +1181,7 @@ Esc 可取消当前框选 / 绘制 / 标题选择等模式。
 
 ### Q7: 如何有效处理包含多个坐标区的组合图？
 
-**当前能力（V261013）**：
+**当前能力（V261013之后）**：
 
 1. **自动**：直接 Extract Data Series 或批量处理——默认按子图分别提取
 2. **手动分割**：Extract → **Subplots** → Auto Detect 或 Draw on image → **Apply N Panel(s) on Figure**
@@ -1201,4 +1201,4 @@ Esc 可取消当前框选 / 绘制 / 标题选择等模式。
 
 欢迎提供典型组合图样本，帮助我们优化模型训练效果。
 
-**版本信息**：DataEX-Sc V261013
+**版本信息**：DataEX-Sc V261130
