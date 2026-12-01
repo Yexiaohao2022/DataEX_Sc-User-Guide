@@ -2,8 +2,6 @@
 
 This guide helps you understand and effectively use the features of DataEX-Sc. DataEX-Sc is a modern web application for automatically extracting data from scatter plots.
 
-**Version**: DataEX-Sc V261013  
-**Highlights**: smart subplot split · per-panel extraction · Scatter Review
 
 ### Test Account
 
@@ -606,16 +604,13 @@ If you have other questions or need assistance, please get in touch with our tec
 
 We welcome you to provide typical samples of composite plots to help us improve model training effectiveness.
 
-**Version**: DataEX-Sc V261130
+**Version**: DataEX-Sc V261201
 
 ---
 
 # DataEX-Sc 用户指南
 
 本指南旨在帮助您了解并有效使用 DataEX-Sc 的各项功能。DataEX-Sc 是一个现代化的 Web 应用，用于从散点图中自动提取数据。
-
-**版本**：DataEX-Sc V261013  
-**本版重点**：组合图智能分割 · 按子图提取 · 人工分类图片
 
 ## 目录
 
@@ -1201,4 +1196,4 @@ Esc 可取消当前框选 / 绘制 / 标题选择等模式。
 
 欢迎提供典型组合图样本，帮助我们优化模型训练效果。
 
-**版本信息**：DataEX-Sc V261130
+**版本信息**：DataEX-Sc V261201
