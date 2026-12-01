@@ -604,7 +604,7 @@ If you have other questions or need assistance, please get in touch with our tec
 
 We welcome you to provide typical samples of composite plots to help us improve model training effectiveness.
 
-**Version**: DataEX-Sc V261201
+**Latest Version**: DataEX-Sc V261201
 
 ---
 
@@ -1194,6 +1194,6 @@ Esc 可取消当前框选 / 绘制 / 标题选择等模式。
 
 如有其他问题或需要帮助，请联系技术支持团队。
 
-欢迎提供典型组合图样本，帮助我们优化模型训练效果。
+欢迎提供典型散点图样本，帮助我们优化模型训练效果。
 
-**版本信息**：DataEX-Sc V261201
+**最新版本**：DataEX-Sc V261201
